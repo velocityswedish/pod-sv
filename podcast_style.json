@@ -1,0 +1,31 @@
+{
+ "brand": "VELOCITY SWEDISH",
+ "language": "Swedish",
+ "native_label": "SVENSKA",
+ "level": "A2",
+ "speaking": "pratar",
+ "listening": "lyssnar",
+ "host1": "ASTRID",
+ "host2": "ERIK",
+ "site": "velocityswedish.com",
+ "accent": [
+  255,
+  197,
+  61
+ ],
+ "accent2": [
+  240,
+  72,
+  92
+ ],
+ "text_keys": [
+  "swedish",
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "sv"
+}
